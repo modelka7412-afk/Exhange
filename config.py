@@ -8,7 +8,7 @@ ADMIN_IDS = [8670267062]
 SUPPORT_USERNAME = ""      # Например, "@pilot_nascar"
 
 # Mini App
-MINI_APP_URL = ""          # Например, "https://exchange.example.org/" без пути
+MINI_APP_URL = "https://exhange-production.up.railway.app"          # Например, "https://exchange.example.org/" без пути
                            # Если оставить пустым, будет работать только бот.
 
 # CryptoBot
