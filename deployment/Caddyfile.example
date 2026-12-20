@@ -1,0 +1,5 @@
+# Замените домен. Caddy и Python работают на одном сервере.
+exchange.example.org {
+    encode zstd gzip
+    reverse_proxy 127.0.0.1:3000
+}
